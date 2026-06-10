@@ -1,0 +1,6 @@
+{
+  "name": "Auto Tune Service Centre",
+  "description": "Premium automotive repair and maintenance services in Niagara Falls, ON. Book oil changes, brake repairs, diagnostics, and tire services online.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
